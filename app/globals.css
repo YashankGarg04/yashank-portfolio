@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RGB triplets so Tailwind opacity modifiers work */
+:root {
+  --bg: 250 250 250;       /* #FAFAFA */
+  --card: 255 255 255;     /* #FFFFFF surface */
+  --border: 229 231 235;   /* #E5E7EB */
+  --fg: 15 23 42;          /* #0F172A */
+  --muted: 71 85 105;      /* #475569 */
+  --accent: 37 99 235;     /* #2563EB */
+  --status: 16 185 129;    /* #10B981 */
+}
+.dark {
+  --bg: 11 15 23;          /* #0B0F17 */
+  --card: 17 24 39;        /* #111827 */
+  --border: 30 41 59;      /* #1E293B */
+  --fg: 248 250 252;       /* #F8FAFC */
+  --muted: 148 163 184;    /* #94A3B8 */
+  --accent: 59 130 246;    /* #3B82F6 */
+  --status: 16 185 129;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-fg antialiased; }
+  h1, h2, h3, .font-serif { letter-spacing: -0.025em; }
+  ::selection { background: rgb(var(--accent) / 0.25); }
+  code, kbd, pre, .prose code, .prose pre { font-family: var(--font-mono), ui-monospace, monospace; }
+}
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-5xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium transition hover:border-fg; }
+  .btn-solid { @apply border-fg bg-fg text-bg hover:opacity-85; }
+  .chip { @apply rounded-md border border-border px-2 py-0.5 font-mono text-[11px] text-muted; }
+}

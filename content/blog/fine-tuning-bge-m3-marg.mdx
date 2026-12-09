@@ -1,0 +1,34 @@
+---
+title: "Fine-Tuning BGE-M3 for Multilingual Retrieval in M.A.R.G."
+description: "A technical overview of the dense and hybrid retrieval work behind M.A.R.G., a multilingual government-scheme search system."
+date: "2026-12-07"
+tags: ["RAG", "Information Retrieval", "Multilingual NLP", "BGE-M3", "Machine Learning"]
+---
+
+# Fine-Tuning BGE-M3 for Multilingual Retrieval in M.A.R.G.
+
+M.A.R.G. is a multilingual semantic search and retrieval-ranking pipeline built by a five-member team at IIT Mandi between September and November 2026. It supports English, Hinglish, and 13 Indian languages across a collection of 4,972 government schemes. The wider system combines retrieval and ranking with an explainable rule engine and a FastAPI `/chat` endpoint. My contribution focused on dense and hybrid retrieval.
+
+## The retrieval problem
+
+A useful search system must retrieve relevant schemes even when a query uses different wording, a regional language, or a mixture of languages. Keyword matching is useful, but semantic retrieval can capture relationships that do not depend on exact term overlap. M.A.R.G. therefore explored a hybrid approach combining BM25 with dense retrieval.
+
+## Fine-tuning the bi-encoder
+
+For dense retrieval, I fine-tuned the BGE-M3 bi-encoder, which has 568 million parameters. The training setup involved 203 million parameters on a Google Colab T4, using mixed precision, in-batch contrastive loss, and hard-negative mining. The goal was to improve the representation of queries and scheme content for the retrieval task.
+
+In the evaluated setup, fine-tuning moved Recall@3 from 0.32 to 0.64 and Mean Reciprocal Rank (MRR) from 0.29 to 0.58. These metrics capture complementary aspects of retrieval: Recall@3 measures whether relevant items appear in the top three, while MRR reflects the position of the first relevant result.
+
+## Hybrid retrieval and reranking
+
+Dense retrieval is one part of the ranking pipeline. M.A.R.G. also used BM25 in a hybrid retrieval approach and evaluated a cross-encoder reranker. In the reported comparison against the BM25 baseline, adding cross-encoder reranking moved Recall@3 from 0.19 to 0.69 and Any-relevant@3 from 0.27 to 0.93.
+
+These figures describe a different comparison from the bi-encoder fine-tuning results above. Keeping the baselines and stages separate is important when interpreting retrieval experiments.
+
+## Evaluation and lessons
+
+The work reinforced the importance of evaluating retrieval systems with more than one metric and keeping comparisons tied to their exact experimental setup. Recall@k and MRR provide useful views of retrieval coverage and ranking position, while ablation studies, split integrity checks, and error analysis help make results more interpretable.
+
+M.A.R.G. brought together multilingual data, dense representations, lexical retrieval, and reranking for a practical information-access problem. The main engineering lesson was that retrieval quality depends not on a single model alone, but on the design and evaluation of the full retrieval pipeline.
+
+*The metrics above reflect the supplied project results. Dataset splits, evaluation protocol details, and further implementation specifics should be added only when verified and documented.*

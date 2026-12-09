@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "profile-overview",
+      "title": "Yashank Garg",
+      "tags": ["profile", "about", "overview", "software-engineering", "ai-ml", "data-engineering", "open-to-work", "remote"],
+      "content": "Yashank Garg is pursuing an MTech in Computer Science & Engineering at IIT Mandi. He completed a BTech in Computer Science & Engineering with a specialization in Artificial Intelligence & Machine Learning. His primary career interest is Software Engineering, with additional interests in AI/ML and Data Engineering. He is open to remote, part-time, and full-time opportunities.",
+      "core": true
+    },
+    {
+      "id": "education-iit-mandi",
+      "title": "MTech, IIT Mandi",
+      "tags": ["education", "mtech", "degree", "iit-mandi", "computer-science", "nlp"],
+      "content": "MTech in Computer Science & Engineering at Indian Institute of Technology (IIT) Mandi, Kamand, India, August 2026–May 2028. Coursework: Natural Language Processing and Data Mining for Decision Making.",
+      "core": false
+    },
+    {
+      "id": "education-gjust",
+      "title": "BTech, GJUST",
+      "tags": ["education", "btech", "degree", "gjust", "hisar", "cgpa", "ai", "machine-learning"],
+      "content": "BTech in Computer Science & Engineering, specialization in Artificial Intelligence & Machine Learning, at Guru Jambheshwar University of Science & Technology, Hisar, India, November 2021–May 2025. CGPA: 7.10/10.",
+      "core": false
+    },
+    {
+      "id": "experience-multixender",
+      "title": "Freelance Blockchain Developer",
+      "tags": ["experience", "work", "freelance", "blockchain", "rust", "multixender"],
+      "content": "For the MultiXender client project, Yashank worked remotely as a Freelance Blockchain Developer from January to February 2024. He built and shipped a production Rust smart contract for multi-recipient token batching and a JavaScript client interface in two weeks. The project reported a 15% increase in client profitability.",
+      "core": false
+    },
+    {
+      "id": "experience-konark-techfest",
+      "title": "Blockchain Education Lead",
+      "tags": ["experience", "work", "leadership", "blockchain", "konark", "techfest"],
+      "content": "At Konark Techfest in Hisar in February 2024, Yashank led a six-member team, set up digital wallets for more than 300 students, and engaged 70% of attendees.",
+      "core": false
+    },
+    {
+      "id": "experience-teaching-assistant",
+      "title": "Teaching Assistant, IIT Mandi",
+      "tags": ["experience", "work", "academic", "teaching-assistant", "ta", "iit-mandi"],
+      "content": "Yashank is a Teaching Assistant at IIT Mandi. Course details are not listed on this portfolio.",
+      "core": false
+    },
+    {
+      "id": "project-marg-overview",
+      "title": "M.A.R.G. Multilingual Retrieval System",
+      "tags": ["project", "projects", "built", "marg", "rag", "retrieval", "multilingual-nlp", "fastapi", "hinglish", "government-schemes"],
+      "content": "M.A.R.G. is a multilingual semantic search and retrieval-ranking pipeline developed at IIT Mandi from September to November 2026 by a team of five. It covers 4,972 government schemes and supports English, Hinglish, and 13 Indian languages. The system includes an explainable rule engine and a FastAPI /chat endpoint. Yashank owned dense and hybrid retrieval.",
+      "core": false
+    },
+    {
+      "id": "project-marg-bi-encoder",
+      "title": "M.A.R.G. BGE-M3 Fine-Tuning",
+      "tags": ["project", "projects", "built", "marg", "bge-m3", "bi-encoder", "dense-retrieval", "fine-tuning", "mrr", "recall"],
+      "content": "Yashank fine-tuned the 568M-parameter BGE-M3 bi-encoder, with 203M parameters trained on a Google Colab T4 using mixed precision, in-batch contrastive loss, and hard-negative mining. In the reported bi-encoder evaluation, Recall@3 increased from 0.32 to 0.64 and MRR from 0.29 to 0.58.",
+      "core": false
+    },
+    {
+      "id": "project-marg-cross-encoder",
+      "title": "M.A.R.G. Cross-Encoder Reranking",
+      "tags": ["project", "projects", "built", "marg", "cross-encoder", "bm25", "reranking", "any-relevant"],
+      "content": "Compared with the BM25 baseline, cross-encoder reranking increased Recall@3 from 0.19 to 0.69 and Any-relevant@3 from 0.27 to 0.93. These results are separate from the fine-tuned BGE-M3 bi-encoder metrics.",
+      "core": false
+    },
+    {
+      "id": "project-multixender",
+      "title": "MultiXender Token Batching",
+      "tags": ["project", "projects", "built", "multixender", "rust", "smart-contracts", "javascript"],
+      "content": "Yashank built and shipped a production Rust smart contract for batching token transfers to multiple recipients, together with a JavaScript client interface, for a client project. Delivery took two weeks; the project reported a 15% increase in client profitability.",
+      "core": false
+    },
+    {
+      "id": "project-isl-translator",
+      "title": "Indian Sign Language to Speech",
+      "tags": ["project", "projects", "built", "indian-sign-language", "sign-language", "mediapipe", "tensorflow", "keras", "capstone"],
+      "content": "BTech capstone project developed from January to May 2025. It covers 40 Indian Sign Language signs, including A–Z and phrases, using 3D hand landmarks from MediaPipe Holistic and a TensorFlow/Keras Sequential classifier.",
+      "core": false
+    },
+    {
+      "id": "skills-programming",
+      "title": "Programming Languages",
+      "tags": ["skills", "tech-stack", "stack", "tech", "languages", "programming", "python", "cpp", "rust", "javascript", "sql"],
+      "content": "Listed programming languages: Python, C++, Rust, JavaScript, and SQL.",
+      "core": false
+    },
+    {
+      "id": "skills-nlp-ml",
+      "title": "NLP and Machine Learning",
+      "tags": ["skills", "tech-stack", "stack", "tech", "nlp", "machine-learning", "retrieval", "pytorch"],
+      "content": "Listed skills: semantic search, dense and hybrid retrieval, BM25, Reciprocal Rank Fusion (RRF), embeddings, cross-encoder reranking, fine-tuning, contrastive learning, multilingual NLP, PyTorch, Hugging Face, TensorFlow, and Keras.",
+      "core": false
+    },
+    {
+      "id": "skills-evaluation",
+      "title": "Retrieval and Model Evaluation",
+      "tags": ["skills", "evaluation", "recall-at-k", "mrr"],
+      "content": "Listed evaluation skills: Recall@k, Mean Reciprocal Rank (MRR), ablation studies, split integrity, and error analysis.",
+      "core": false
+    },
+    {
+      "id": "skills-backend-tools",
+      "title": "Backend and Developer Tools",
+      "tags": ["skills", "tech-stack", "stack", "tech", "tools", "backend", "fastapi", "rest-api", "git"],
+      "content": "Listed backend and tooling skills: FastAPI, REST APIs, SQL, Git/GitHub, Google Colab, and Rust smart contracts.",
+      "core": false
+    },
+    {
+      "id": "achievements",
+      "title": "Awards and Achievements",
+      "tags": ["achievements", "achievement", "awards", "robotics", "robozest", "science-olympiad"],
+      "content": "Top 4 in the Line Following Challenge at ROBOZEST'18, a state-level event; 3rd place in a school-level Science Olympiad.",
+      "core": false
+    },
+    {
+      "id": "contact-links",
+      "title": "Contact and Profiles",
+      "tags": ["contact", "reach", "phone", "github", "linkedin", "email"],
+      "content": "Email: yashankgarg04@gmail.com. GitHub: https://github.com/YashankGarg04. LinkedIn: https://www.linkedin.com/in/yashankgarg/. No phone number is included in the public portfolio.",
+      "core": true
+    }
+  ]
+}

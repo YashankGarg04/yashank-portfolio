@@ -1,0 +1,234 @@
+{
+  "profile": {
+    "name": "Yashank Garg",
+    "headline": "Building intelligent systems through software engineering and applied AI.",
+    "subtitle": "MTech CSE at IIT Mandi | Software Engineering | NLP & Information Retrieval",
+    "bio": [
+      "I'm Yashank Garg, an MTech student in Computer Science & Engineering at IIT Mandi, with an undergraduate specialization in Artificial Intelligence and Machine Learning.",
+      "I work on software systems and applied machine learning, with a primary focus on semantic search, multilingual NLP, retrieval pipelines, and backend development.",
+      "I'm interested in Software Engineering, AI/ML, and Data Engineering opportunities."
+    ],
+    "location": "Kamand, India",
+    "github": "https://github.com/YashankGarg04",
+    "linkedin": "https://www.linkedin.com/in/yashankgarg/",
+    "email": "yashankgarg04@gmail.com",
+    "phone": null,
+    "target_roles": [
+      "Software Engineering",
+      "AI/ML Engineering",
+      "Data Engineering"
+    ],
+    "work_preferences": [
+      "Remote",
+      "Part-time",
+      "Full-time"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Indian Institute of Technology (IIT) Mandi",
+      "location": "Kamand, India",
+      "degree": "MTech",
+      "field": "Computer Science & Engineering",
+      "start": "Aug 2026",
+      "end": "May 2028",
+      "status": "In progress",
+      "coursework": [
+        "Natural Language Processing",
+        "Data Mining for Decision Making"
+      ]
+    },
+    {
+      "institution": "Guru Jambheshwar University of Science & Technology",
+      "location": "Hisar, India",
+      "degree": "BTech",
+      "field": "Computer Science & Engineering",
+      "specialization": "Artificial Intelligence & Machine Learning",
+      "start": "Nov 2021",
+      "end": "May 2025",
+      "cgpa": "7.10/10",
+      "status": "Completed"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "MultiXender",
+      "type": "Client Project",
+      "role": "Freelance Blockchain Developer",
+      "location": "Remote",
+      "start": "Jan 2024",
+      "end": "Feb 2024",
+      "description": "Built and shipped a production Rust smart contract for multi-recipient token batching, together with a JavaScript client interface, in two weeks.",
+      "impact": "Drove a 15% increase in client profitability."
+    },
+    {
+      "organization": "Konark Techfest",
+      "type": "Leadership",
+      "role": "Blockchain Education Lead",
+      "location": "Hisar",
+      "date": "Feb 2024",
+      "description": "Led a six-member team, set up digital wallets for more than 300 students, and engaged 70% of attendees."
+    },
+    {
+      "organization": "Indian Institute of Technology (IIT) Mandi",
+      "type": "Academic Experience",
+      "role": "Teaching Assistant",
+      "location": "Kamand, India",
+      "description": "Teaching Assistant at IIT Mandi.",
+      "course": null,
+      "responsibilities": null,
+      "dates": null
+    }
+  ],
+  "projects": [
+    {
+      "id": "marg",
+      "name": "M.A.R.G. — Multilingual Search & Retrieval-Ranking",
+      "period": "Sep–Nov 2026",
+      "context": "IIT Mandi; team of 5",
+      "description": "Built a multilingual semantic search and retrieval-ranking pipeline for 4,972 government schemes, supporting English, Hinglish, and 13 Indian languages. The system includes an explainable rule engine and a FastAPI /chat endpoint.",
+      "ownership": "Owned dense and hybrid retrieval.",
+      "technical_details": [
+        "Fine-tuned the BGE-M3 bi-encoder (568M parameters; 203M trained) on Google Colab T4 using mixed precision.",
+        "Used in-batch contrastive loss and hard-negative mining.",
+        "Evaluated retrieval using Recall@k, MRR, and Any-relevant@k."
+      ],
+      "results": [
+        {
+          "method": "Fine-tuned BGE-M3 bi-encoder",
+          "metric": "Recall@3",
+          "from": 0.32,
+          "to": 0.64
+        },
+        {
+          "method": "Fine-tuned BGE-M3 bi-encoder",
+          "metric": "MRR",
+          "from": 0.29,
+          "to": 0.58
+        },
+        {
+          "method": "Cross-encoder reranking compared with BM25 baseline",
+          "metric": "Recall@3",
+          "from": 0.19,
+          "to": 0.69
+        },
+        {
+          "method": "Cross-encoder reranking compared with BM25 baseline",
+          "metric": "Any-relevant@3",
+          "from": 0.27,
+          "to": 0.93
+        }
+      ],
+      "technologies": [
+        "Python",
+        "BGE-M3",
+        "PyTorch",
+        "Hugging Face",
+        "BM25",
+        "Reciprocal Rank Fusion (RRF)",
+        "Cross-Encoder Reranking",
+        "Contrastive Learning",
+        "FastAPI",
+        "Google Colab"
+      ],
+      "languages_supported": [
+        "English",
+        "Hinglish",
+        "13 Indian languages"
+      ],
+      "dataset_size": 4972
+    },
+    {
+      "id": "multixender",
+      "name": "MultiXender — Multi-Recipient Token Batching",
+      "period": "Jan–Feb 2024",
+      "context": "Client project",
+      "description": "Built and shipped a production Rust smart contract for batching token transfers to multiple recipients, alongside a JavaScript client interface.",
+      "ownership": "Freelance blockchain development.",
+      "delivery_time": "2 weeks",
+      "reported_impact": "15% increase in client profitability.",
+      "technologies": [
+        "Rust",
+        "Smart Contracts",
+        "JavaScript",
+        "Blockchain"
+      ]
+    },
+    {
+      "id": "isl-speech",
+      "name": "Indian Sign Language to Speech Translation System",
+      "period": "Jan–May 2025",
+      "context": "BTech capstone project",
+      "description": "Developed a sign-to-speech translation system covering 40 Indian Sign Language signs, including A–Z and phrases. Used 3D hand landmarks extracted with MediaPipe Holistic and a TensorFlow/Keras Sequential classifier.",
+      "technical_details": [
+        "Extracted 3D hand landmarks using MediaPipe Holistic.",
+        "Trained a Sequential classification model using TensorFlow/Keras.",
+        "Covered 40 signs, including alphabet signs and phrases."
+      ],
+      "technologies": [
+        "Python",
+        "MediaPipe Holistic",
+        "TensorFlow",
+        "Keras",
+        "Machine Learning"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "C++",
+      "Rust",
+      "JavaScript",
+      "SQL"
+    ],
+    "nlp_ml": [
+      "Semantic Search",
+      "Dense Retrieval",
+      "Hybrid Retrieval",
+      "BM25",
+      "Reciprocal Rank Fusion (RRF)",
+      "Embeddings",
+      "Cross-Encoder Reranking",
+      "Fine-tuning",
+      "Contrastive Learning",
+      "Multilingual NLP",
+      "PyTorch",
+      "Hugging Face",
+      "TensorFlow",
+      "Keras"
+    ],
+    "evaluation": [
+      "Recall@k",
+      "Mean Reciprocal Rank (MRR)",
+      "Ablation Studies",
+      "Split Integrity",
+      "Error Analysis"
+    ],
+    "backend_and_tools": [
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "Git",
+      "GitHub",
+      "Google Colab",
+      "Rust Smart Contracts"
+    ]
+  },
+  "achievements": [
+    {
+      "title": "Top 4 — Line Following Challenge",
+      "event": "ROBOZEST'18",
+      "level": "State Level"
+    },
+    {
+      "title": "3rd Place — Science Olympiad",
+      "level": "School Level"
+    }
+  ],
+  "contact": {
+    "email": "yashankgarg04@gmail.com",
+    "github": "https://github.com/YashankGarg04",
+    "linkedin": "https://www.linkedin.com/in/yashankgarg/"
+  }
+}
